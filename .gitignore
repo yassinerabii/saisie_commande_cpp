@@ -1,0 +1,7 @@
+/build*/
+/cmake-build-*/
+/dist/
+*.exe
+*.dll
+/sortie.csv
+/.idea/
