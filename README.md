@@ -1,4 +1,4 @@
-# Gestion des commandes
+git push -u origin maingit push -u origin main# Gestion des commandes
 
 Application de bureau de saisie et de suivi des commandes, développée en C++17
 avec Qt 6 Widgets. Les commandes et leurs motifs sont gérés depuis une
@@ -215,3 +215,4 @@ windeployqt build/Release/GestionCommandes.exe
   and handles application operations.
 
 The project follows the Model-View-Controller (MVC) pattern.
+# saisie_commande_cpp
