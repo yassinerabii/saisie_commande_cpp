@@ -1,7 +1,7 @@
 # Gestion des commandes (Fr)
 
 <p align="center">
-  <b>[ 🇫🇷 <a href="#-Gestion-des-commandes-(Fr)">Français</a> | 🇬🇧 <a href="#-Order-Management-(English)">English</a> ]</b>
+  <b>[ 🇫🇷 <a href="#gestion-des-commandes">Français</a> | 🇬🇧 <a href="#order-management-english">English</a> ]</b>
 </p>
 
 Application de bureau de saisie et de suivi des commandes, développée en C++17
