@@ -1,4 +1,4 @@
-git push -u origin maingit push -u origin main# Gestion des commandes
+# Gestion des commandes (Fr)
 
 Application de bureau de saisie et de suivi des commandes, développée en C++17
 avec Qt 6 Widgets. Les commandes et leurs motifs sont gérés depuis une
