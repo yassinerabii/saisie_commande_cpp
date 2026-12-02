@@ -1,4 +1,8 @@
-# Gestion des commandes (Fr[# Gestion des commandes (Fr)]) | EN[# Order Management (English)]
+# Gestion des commandes (Fr)
+
+<p align="center">
+  <b>[ 🇫🇷 <a href="#-Gestion-des-commandes-(Fr)">Français</a> | 🇬🇧 <a href="#-Order-Management-(English)">English</a> ]</b>
+</p>
 
 Application de bureau de saisie et de suivi des commandes, développée en C++17
 avec Qt 6 Widgets. Les commandes et leurs motifs sont gérés depuis une
