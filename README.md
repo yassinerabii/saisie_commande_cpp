@@ -218,5 +218,4 @@ windeployqt build/Release/GestionCommandes.exe
 - `src/controllers/`: `AppController`, which connects the views to the model
   and handles application operations.
 
-The project follows the Model-View-Controller (MVC) pattern.
-# saisie_commande_cpp
+The project follows the Model-View-Controller (MVC) pattern
